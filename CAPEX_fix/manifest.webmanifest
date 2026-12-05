@@ -1,0 +1,42 @@
+{
+  "name": "CAPEX Control · ZNI/PEM-F/05",
+  "short_name": "CAPEX",
+  "description": "CAPEX Project, Payment & Budget Control — PE-Maintenance",
+  "id": "/capex/",
+  "start_url": "/capex/",
+  "scope": "/capex/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#0B1324",
+  "theme_color": "#0B1324",
+  "lang": "id",
+  "categories": [
+    "business",
+    "finance",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

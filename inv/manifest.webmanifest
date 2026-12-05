@@ -2,9 +2,9 @@
   "name": "ZIACS Investigasi Asset",
   "short_name": "Investigasi",
   "description": "Investigasi Asset lapangan: scan QR, cek kondisi, foto bukti",
-  "id": "./",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/ziacs/inv/",
+  "start_url": "/ziacs/inv/",
+  "scope": "/ziacs/inv/",
   "display": "standalone",
   "display_override": [
     "window-controls-overlay",
